@@ -5,7 +5,7 @@
 
 I'm a software and embedded developer with hands-on experience ranging from production web platforms to microcontroller firmware. I founded and operate **AutoVINReveal**, a vehicle-history platform with 1,500+ users and ~$30K in processed payments. I also design robotics and embedded systems on STM32 and Raspberry Pi, including an **AI-driven autonomous rover** that searches for and identifies objects.
 
-**Seeking junior / entry-level roles across Canada** (remote or relocation). Available part-time now and full-time from December 21, 2026.
+**Seeking junior / entry-level roles across Canada** (remote or relocation). **Available immediately.**
 
 | Project | Summary |
 |---|---|
@@ -133,4 +133,4 @@ Rockwell / Allen-Bradley experience from academic and lab projects:
 
 ## Contact
 
-📧 [niyiollie@gmail.com](mailto:niyiollie@gmail.com) · 📍 Edmonton, AB · Open to remote work or relocation anywhere in Canada
+📧 [niyiollie@gmail.com](mailto:niyiollie@gmail.com) · 📍 Edmonton, AB · Available immediately · Open to remote work or relocation anywhere in Canada
