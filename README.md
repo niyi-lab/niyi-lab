@@ -3,13 +3,13 @@
 **Full-Stack Software · Embedded Systems · Robotics · Industrial Automation**<br>
 📍 Edmonton, Alberta · 🎓 Computer Engineering Technology, NAIT (completed December 2026)
 
-I'm a software and embedded developer with hands-on experience ranging from production web platforms to microcontroller firmware. I founded and operate **AutoVINReveal**, a vehicle-history platform with 2,000+ users and ~$40K in processed payments. I also design robotics and embedded systems on STM32 and Raspberry Pi, including an **AI-driven autonomous rover** that searches for and identifies objects.
+I'm a software and embedded developer with hands-on experience ranging from production web platforms to microcontroller firmware. I founded and operate **AutoVINReveal**, a vehicle-history platform with 1,500+ users and ~$40K in processed payments. I also design robotics and embedded systems on STM32 and Raspberry Pi, including an **AI-driven autonomous rover** that searches for and identifies objects.
 
 **Seeking junior / entry-level roles across Canada** (remote or relocation). **Available immediately.**
 
 | Project | Summary |
 |---|---|
-| 🚗 **AutoVINReveal** | Vehicle-history report platform I built and operate solo: 2,000+ users, ~$40K in processed payments |
+| 🚗 **AutoVINReveal** | Vehicle-history report platform I built and operate solo: 1,500+ users, ~$40K in processed payments |
 | 🤖 **AI Autonomous Rover** | Rover driven entirely by AI that explores a room, searches for objects and identifies them, using LiDAR SLAM and an STM32 safety controller |
 | 🎮 **USB Game Controller** | Custom gamepad built on an STM32 microcontroller, recognized by any PC as a standard USB controller |
 | ⚙️ **Industrial Automation** | PLC programming, HMI design and VFD control with Allen-Bradley Studio 5000 and FactoryTalk |
@@ -20,7 +20,7 @@ I'm a software and embedded developer with hands-on experience ranging from prod
 
 A live automotive-data platform: **[autovinreveal.com](https://www.autovinreveal.com)** · source: **[niyi-lab/autovinreveal](https://github.com/niyi-lab/autovinreveal)**
 
-**2,000+ active users · ~$40K in processed customer transactions**
+**1,500+ active users · ~$40K in processed customer transactions**
 
 Responsible for the entire product: architecture, development, payments, infrastructure, security and customer support.
 
