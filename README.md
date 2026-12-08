@@ -11,7 +11,7 @@ I'm a software and embedded developer with hands-on experience ranging from prod
 |---|---|
 | 🚗 **AutoVINReveal** | Vehicle-history report platform I built and operate solo: 1,500+ users, ~$40K in processed payments |
 | 🤖 **AI Autonomous Rover** | Rover driven entirely by AI that explores a room, searches for objects and identifies them, using LiDAR SLAM and an STM32 safety controller |
-| 🎮 **USB Game Controller** | Custom gamepad built on an STM32 microcontroller, recognized by any PC as a standard USB controller |
+| 🎮 **[USB Game Controller](https://github.com/niyi-lab/stm32-usb-gamepad)** | Custom gamepad built on an STM32 microcontroller, recognized by any PC as a standard USB controller |
 | ⚙️ **Industrial Automation** | PLC programming, HMI design and VFD control with Allen-Bradley Studio 5000 and FactoryTalk |
 
 ---
@@ -88,6 +88,8 @@ A two-joystick game controller I designed and built on an STM32F411 "Black Pill"
 - **14 buttons.** A/B/X/Y, D-pad, L1/L2/R1/R2 and both joystick clicks, all active-low with internal pull-up resistors.
 - **Clock configuration.** A 25 MHz crystal and PLL produce a 96 MHz CPU clock and the exact 48 MHz clock USB requires.
 - **Iterative development.** It progressed from an STM32F401 ADC test to a NUCLEO-G0 prototype with serial debugging, and then to the final USB build. The schematic was drawn in KiCad.
+
+**Source code:** [niyi-lab/stm32-usb-gamepad](https://github.com/niyi-lab/stm32-usb-gamepad)
 
 ### Coursework & Lab Work
 
