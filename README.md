@@ -12,7 +12,7 @@ I'm a software and embedded developer with hands-on experience ranging from prod
 | 🚗 **AutoVINReveal** | Vehicle-history report platform I built and operate solo: 1,500+ users, ~$40K in processed payments |
 | 🤖 **AI Autonomous Rover** | Rover driven entirely by AI that explores a room, searches for objects and identifies them, using LiDAR SLAM and an STM32 safety controller |
 | 🎮 **[USB Game Controller](https://github.com/niyi-lab/stm32-usb-gamepad)** | Custom gamepad built on an STM32 microcontroller, recognized by any PC as a standard USB controller |
-| ⚙️ **Industrial Automation** | PLC programming, HMI design and VFD control with Allen-Bradley Studio 5000 and FactoryTalk |
+| ⚙️ **Industrial Automation** | PLC programming on Allen-Bradley CompactLogix in Studio 5000, plus Modbus/RS-485 and MQTT |
 
 ---
 
@@ -85,7 +85,7 @@ A two-joystick game controller I designed and built on an STM32F411 "Black Pill"
 
 - **Custom USB HID implementation.** I wrote the HID report descriptor by hand: 4 analog axes and 16 buttons in a 6-byte report, sent about 200 times per second.
 - **Joystick input with ADC + DMA.** The ADC continuously samples all four joystick axes and DMA transfers the results to memory, so the main loop never waits on a conversion. Readings are scaled from 12 to 8 bits and the Y axes are inverted to match the physical sticks.
-- **14 buttons.** A/B/X/Y, D-pad, L1/L2/R1/R2 and both joystick clicks, all active-low with internal pull-up resistors.
+- **16 buttons.** All active-low with internal pull-up resistors.
 - **Clock configuration.** A 25 MHz crystal and PLL produce a 96 MHz CPU clock and the exact 48 MHz clock USB requires.
 - **Iterative development.** It progressed from an STM32F401 ADC test to a NUCLEO-G0 prototype with serial debugging, and then to the final USB build. The schematic was drawn in KiCad.
 
@@ -101,7 +101,7 @@ C/C++ microcontroller programming for GPIO, ADC, PWM, timers, interrupts, sensor
 
 Rockwell / Allen-Bradley experience from academic and lab projects:
 
-**Studio 5000** (Ladder Logic + Structured Text) · **FactoryTalk View** HMI screens · **PowerFlex** VFDs · **Micro800** controllers · sequencing and state-based machine logic with safety interlocks · high-speed counters and pulse-based instrumentation · meter K-factor proving · state diagrams for equipment modelling and troubleshooting.
+**Studio 5000** (Ladder Logic + Structured Text) on **CompactLogix L24ER and L27ERM** · sequencing and state-based machine logic with safety interlocks (e.g. chemical-plant tank fill/drain) · high-speed counters and pulse-based instrumentation · meter K-factor proving · state diagrams for equipment modelling and troubleshooting · **LabVIEW + DAQ** sensor calibration · relays, TRIACs and motor control · **Modbus, RS-485 and MQTT** communications.
 
 ---
 
@@ -113,7 +113,7 @@ Rockwell / Allen-Bradley experience from academic and lab projects:
 | **Embedded firmware** | STM32 (F4, G0) · STM32CubeIDE / CubeMX / HAL · GPIO · ADC + DMA · PWM · timers & interrupts · UART · USB device (HID) · watchdogs · encoders · motor control · serial protocol design |
 | **Robotics & embedded Linux** | Raspberry Pi 5 · Ubuntu 24.04 · ROS 2 Jazzy · SLAM Toolbox · LiDAR · odometry & TF · AI-driven control · systemd services · udev rules |
 | **Electronics & PCB** | KiCad schematic capture & PCB layout (2- and 4-layer) · JLCPCB fab & assembly files (Gerbers, BOM, CPL) · voltage references, comparators, watchdog ICs, logic latches · breadboard prototyping · oscilloscope & multimeter · board-level fault diagnosis |
-| **Industrial automation** | Studio 5000 (Ladder Logic, Structured Text) · FactoryTalk View · PowerFlex VFDs · Micro800 · high-speed counters · K-factor proving · safety interlocks · state diagrams |
+| **Industrial automation** | Studio 5000 (Ladder Logic, Structured Text) · CompactLogix L24ER / L27ERM · high-speed counters · K-factor proving · safety interlocks · state diagrams · LabVIEW + DAQ · Modbus · RS-485 · MQTT |
 | **Backend** | Node.js · Express · Python aiohttp · ASP.NET Core Minimal APIs · REST · WebSockets · webhooks · caching · authentication & authorization · OAuth |
 | **Data** | PostgreSQL · Supabase (row-level security) · MySQL · SQL Server · SQLite · schema design · stored procedures |
 | **Payments** | Stripe · PayPal · NOWPayments · webhooks · idempotency · transaction state |
