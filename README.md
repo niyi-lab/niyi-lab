@@ -9,7 +9,7 @@ I'm a software and embedded developer with hands-on experience ranging from prod
 
 | Project | Summary |
 |---|---|
-| 🚗 **AutoVINReveal** | Vehicle-history report platform I built and operate solo: 1,500+ users, ~$40K in processed payments |
+| 🚗 **[AutoVINReveal](autovinreveal/README.md)** | Vehicle-history report platform I built and operate solo: 1,500+ users, ~$40K in processed payments |
 | 🤖 **AI Autonomous Rover** | Rover driven entirely by AI that explores a room, searches for objects and identifies them, using LiDAR SLAM and an STM32 safety controller |
 | 🎮 **[USB Game Controller](https://github.com/niyi-lab/stm32-usb-gamepad)** | Custom gamepad built on an STM32 microcontroller, recognized by any PC as a standard USB controller |
 | ⚙️ **Industrial Automation** | PLC programming on Allen-Bradley CompactLogix in Studio 5000, plus Modbus/RS-485 and MQTT |
@@ -18,7 +18,7 @@ I'm a software and embedded developer with hands-on experience ranging from prod
 
 ## 🚗 AutoVINReveal · Founder & Sole Developer, 2025–present
 
-A live automotive-data platform: **[autovinreveal.com](https://www.autovinreveal.com)** · source: **[niyi-lab/autovinreveal](https://github.com/niyi-lab/autovinreveal)**
+A live automotive-data platform: **[autovinreveal.com](https://www.autovinreveal.com)** · write-up and screenshots: **[autovinreveal/](autovinreveal/README.md)**
 
 **1,500+ active users · ~$40K in processed customer transactions**
 
